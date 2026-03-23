@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pop the Balloons 🎈</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1 class="title">Pop the Balloons 🎈</h1>
+
+    <div class="balloon-container">
+
+      <div class="balloon" onclick="popBalloon(this, 'Success in everything you do 💼')">🎈</div>
+      <div class="balloon" onclick="popBalloon(this, 'Endless happiness 😊')">🎈</div>
+      <div class="balloon" onclick="popBalloon(this, 'Good health always 💪')">🎈</div>
+      <div class="balloon" onclick="popBalloon(this, 'Financial breakthrough 💰')">🎈</div>
+      <div class="balloon" onclick="popBalloon(this, 'Peace of mind 🧘‍♂️')">🎈</div>
+      <div class="balloon" onclick="popBalloon(this, 'Great opportunities 🚀')">🎈</div>
+      <div class="balloon" onclick="popBalloon(this, 'True love ❤️')">🎈</div>
+      <div class="balloon" onclick="popBalloon(this, 'A fulfilled life ✨')">🎈</div>
+
+    </div>
+
+    <p id="balloonMessage" class="balloon-message"></p>
+
+    <div class="nav-buttons">
+      <button class="btn" onclick="goToPage('wish.html')">⬅ Back</button>
+      <button class="btn" onclick="restart()">Restart 🔄</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

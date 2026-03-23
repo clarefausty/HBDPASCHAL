@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Make a Wish 🕯️</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1 class="title">Make a Wish 🕯️</h1>
+
+    <div class="candle" id="candle" onclick="blowCandle()">🕯️</div>
+    <p id="blowHint" class="hint">Tap the candle to blow it out 💨</p>
+
+    <p class="wish-text">Close your eyes… and make a wish.</p>
+
+    <p id="wishMessage" class="wish-message">
+      ✨ May your wish come true ✨
+    </p>
+
+    <div class="nav-buttons">
+      <button class="btn" onclick="goToPage('letter.html')">⬅ Back</button>
+      <button class="btn" onclick="goToPage('balloons.html')">Next ➡</button>
+    </div>
+
+    <audio id="bgMusic" autoplay loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
